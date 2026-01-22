@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai-whisper
+transformers
+torch
+sentencepiece
+ffmpeg-python
